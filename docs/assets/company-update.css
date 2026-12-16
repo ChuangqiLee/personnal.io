@@ -1,0 +1,30 @@
+/* Company page, 2026-12 update: company logo link, the two-minute product film in the hero,
+   Neuroboost status line and links, the lab-services scope card and the three-step workflow. */
+
+/* Company logo, linked to the company website */
+.corp-logo-link{display:inline-flex;align-items:center;line-height:0;border-radius:6px;transition:opacity .2s}
+.corp-logo-link:hover{opacity:.82}
+.corp-logo-link:focus-visible{outline:2px solid #8fb4ff;outline-offset:6px}
+.corp-logo{display:block;height:54px;width:auto}
+@media(max-width:750px){.corp-logo{height:42px}}
+
+/* Hero: the product film (16:9, with sound and controls, never autoplayed) */
+.corp-hero-film video,
+.edition-site.corporate-page .corp-hero-film video{height:auto;aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:12px}
+.corp-hero-film figcaption a{color:#c6d4dc;font-size:10px;letter-spacing:.03em;white-space:nowrap}
+.corp-hero-film figcaption a:hover{color:#fff}
+
+/* Neuroboost: status line and links */
+body.tech-site .neuroboost-status{margin:20px 0 0;font-size:12px;line-height:1.75;color:#9fb0c4!important}
+.neuroboost-links{display:flex;flex-wrap:wrap;gap:14px 28px;margin-top:24px}
+.neuroboost-links .neuroboost-demo-link{margin:0}
+
+/* Lab services: the scope card fills the last grid cell */
+body.tech-site .qe-service.qe-scope{border-style:dashed!important;background:linear-gradient(160deg,rgba(143,180,255,.08),rgba(255,255,255,.01))!important}
+body.tech-site .qe-service.qe-scope .qe-card-top{margin-top:14px}
+body.tech-site .qe-service.qe-scope .qe-micro{color:#a8bfea!important}
+
+/* How we work: three steps on one row */
+.qe-steps.qe-steps-3 li:nth-last-child(-n+3){border-bottom:0}
+@media(max-width:760px){.qe-steps.qe-steps-3 li:last-child{grid-column:1/-1}}
+@media(max-width:520px){.qe-steps.qe-steps-3 li:last-child{grid-column:auto}}

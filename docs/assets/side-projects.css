@@ -1,0 +1,36 @@
+/* Side projects (兴趣开发): small games made for fun. The game cards reuse game-studio.css. */
+.sp-hero{padding-top:90px;padding-bottom:70px}
+body.tech-site .sp-hero .qe-kicker{color:#d9a27a!important}
+.detail-page .page-content .sp-hero h1{font:500 clamp(46px,5.6vw,80px)/1.05 var(--sans);letter-spacing:-.035em;color:#fff;margin:22px 0 26px;max-width:15ch}
+html[lang=zh-CN] .detail-page .page-content .sp-hero h1{letter-spacing:0;line-height:1.25}
+body.tech-site .sp-hero .sp-lead{max-width:640px;font-size:16px;line-height:1.95;color:#b8c0c9!important;margin:0}
+.sp-index{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin:36px 0 0;padding:0}
+.sp-index a{display:inline-flex;align-items:center;gap:12px;padding:11px 18px 11px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.14);color:#f1e7dd;font-size:14px;transition:border-color .2s,background .2s}
+.sp-index a:hover{border-color:rgba(255,179,107,.6);background:rgba(255,179,107,.08)}
+.sp-index-no{font:12px/1 var(--mono,monospace);color:#d9a27a}
+
+/* Game blocks */
+.sp-game{padding:96px 0}
+.sp-game .gs-feature{margin-top:0}
+.sp-game-logo{display:block;width:auto;height:88px;max-width:100%;object-fit:contain;object-position:left center;margin:0 0 22px}
+.sp-game.is-flip .gs-copy{order:2}
+@media(max-width:900px){.sp-game.is-flip .gs-copy{order:0}.sp-game-logo{height:70px}}
+
+/* Per-game accents */
+.sp-chain-survivor:before{background:radial-gradient(closest-side,rgba(255,92,110,.16),transparent)}
+body.tech-site .sp-chain-survivor .gs-copy .eyebrow{color:#ff9aa5!important}
+body.tech-site .sp-chain-survivor .gs-play-btn{background:linear-gradient(100deg,#ffb36b 0%,#ff6f7d 60%,#e8508a 100%)}
+.sp-chain-survivor .gs-preview{background:radial-gradient(70% 60% at 45% 45%,rgba(255,110,125,.14),transparent 70%)}
+.sp-canghai:before{background:radial-gradient(closest-side,rgba(80,200,190,.16),transparent)}
+body.tech-site .sp-canghai .gs-copy .eyebrow{color:#8fd9cf!important}
+body.tech-site .sp-canghai .gs-play-btn{background:linear-gradient(100deg,#ffd27a 0%,#8fd9a8 55%,#52c2d6 100%);color:#0f2422!important}
+body.tech-site .sp-canghai .gs-play-btn:hover{color:#0f2422!important;box-shadow:0 18px 40px -14px rgba(82,194,214,.8)}
+.sp-canghai .gs-preview{background:radial-gradient(70% 60% at 55% 45%,rgba(90,200,190,.14),transparent 70%)}
+.sp-canghai .gs-play-icon{background:#6fd0c0}
+
+/* Footnote and company link */
+.sp-foot{padding:10px 0 80px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:26px 40px;border-top:1px solid rgba(255,255,255,.06);padding-top:40px}
+body.tech-site .sp-foot .sp-note{max-width:560px;font-size:12px;line-height:1.8;color:#8f8a86!important;margin:0}
+.sp-company{display:inline-flex;align-items:center;gap:16px;padding:12px 20px 12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.12);color:#d7dee6;font-size:13px;transition:border-color .2s,background .2s}
+.sp-company:hover{border-color:rgba(143,180,255,.5);background:rgba(143,180,255,.06);color:#fff}
+.sp-company img{height:40px;width:auto;display:block}
