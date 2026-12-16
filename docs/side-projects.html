@@ -1,74 +1,125 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05070d">
 <title data-en="Side projects — Chuangqi Li" data-zh="兴趣开发 — Chuangqi Li">Side projects — Chuangqi Li</title>
-<link rel="icon" href="assets/favicon.svg?v=li-mark-20261015" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/company.css"><link rel="stylesheet" href="assets/multipage.css?v=research-update"><link rel="stylesheet" href="assets/company-refresh.css?v=20260912"><script src="assets/main.js?v=20261106-cv" defer></script><link rel="stylesheet" href="assets/corporate.css?v=20261106-company"><link rel="stylesheet" href="assets/site-polish.css"><meta name="description" content="Small games Chuangqi Li makes for fun in spare time: Miaomiao Shounaguan, Chain Survivor and Canghai Sangtian, all playable in the browser."><link rel="canonical" href="https://chuangqilee.github.io/personnal.io/side-projects.html"><meta property="og:title" content="Side projects — Chuangqi Li"><meta property="og:description" content="Small games Chuangqi Li makes for fun in spare time: Miaomiao Shounaguan, Chain Survivor and Canghai Sangtian, all playable in the browser."><meta property="og:url" content="https://chuangqilee.github.io/personnal.io/side-projects.html"><meta property="og:type" content="website"><link rel="stylesheet" href="assets/edition.css?v=20261001b"><script src="assets/edition.js?v=20261001b" defer></script><link rel="stylesheet" href="assets/brand.css?v=20261001"><link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin><script>try{if(!sessionStorage.getItem('li-intro')&&!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&localStorage.getItem('edition-reduce-motion')!=='true'){document.documentElement.classList.add('li-intro-on');self.liIntroAt=performance.now()}}catch(e){}</script><link rel="stylesheet" href="assets/tech.css?v=20261106-profile"><link rel="stylesheet" href="assets/game-studio.css?v=20261216"><link rel="stylesheet" href="assets/side-projects.css?v=20261216"><script src="assets/tech.js?v=20261106-profile" defer></script></head>
+<link rel="icon" href="assets/favicon.svg?v=li-mark-20261015" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/company.css"><link rel="stylesheet" href="assets/multipage.css?v=research-update"><link rel="stylesheet" href="assets/company-refresh.css?v=20260912"><script src="assets/main.js?v=20261106-cv" defer></script><link rel="stylesheet" href="assets/corporate.css?v=20261106-company"><link rel="stylesheet" href="assets/site-polish.css"><meta name="description" content="Side projects Chuangqi Li makes for fun, sorted by type: small browser games and more."><link rel="canonical" href="https://chuangqilee.github.io/personnal.io/side-projects.html"><meta property="og:title" content="Side projects — Chuangqi Li"><meta property="og:description" content="Side projects Chuangqi Li makes for fun, sorted by type: small browser games and more."><meta property="og:url" content="https://chuangqilee.github.io/personnal.io/side-projects.html"><meta property="og:type" content="website"><link rel="stylesheet" href="assets/edition.css?v=20261001b"><script src="assets/edition.js?v=20261001b" defer></script><link rel="stylesheet" href="assets/brand.css?v=20261001"><link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin><script>try{if(!sessionStorage.getItem('li-intro')&&!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&localStorage.getItem('edition-reduce-motion')!=='true'){document.documentElement.classList.add('li-intro-on');self.liIntroAt=performance.now()}}catch(e){}</script><link rel="stylesheet" href="assets/tech.css?v=20261106-profile"><link rel="stylesheet" href="assets/side-projects.css?v=20261216b"><script src="assets/side-projects.js?v=20261216b" defer></script><script src="assets/tech.js?v=20261106-profile" defer></script></head>
 <body id="top" class="tech-site multipage detail-page page-side-projects corporate-page edition-site"><a class="skip-link" href="#main"><span data-en="Skip to content" data-zh="跳转到正文">Skip to content</span></a>
 <header class="header"><div class="nav-wrap">
 <a class="brand" href="index.html" aria-label="Chuangqi Li home"><img class="brand-mark" src="assets/monogram.svg?v=li-20261015" width="43" height="43" alt="" aria-hidden="true" decoding="async"><span class="brand-name">Chuangqi Li</span></a>
 <nav aria-label="Main navigation" id="navigation"><a href="index.html"><span data-en="Home" data-zh="首页">Home</span></a><a href="news.html"><span data-en="News" data-zh="动态">News</span></a><a href="research.html"><span data-en="Research" data-zh="研究">Research</span></a><a href="publications.html"><span data-en="Publications" data-zh="论文">Publications</span></a><a href="experience.html"><span data-en="Experience" data-zh="经历">Experience</span></a><a href="company.html"><span data-en="Company" data-zh="公司">Company</span></a><a href="side-projects.html" class="active" aria-current="page"><span data-en="Side projects" data-zh="兴趣开发">Side projects</span></a><a href="life.html"><span data-en="Life" data-zh="生活">Life</span></a><a href="contact.html"><span data-en="Contact" data-zh="联系">Contact</span></a></nav>
 <div class="nav-actions"><button class="language" id="language" type="button" aria-label="Switch to Chinese">中 / EN</button><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span></button></div>
 </div></header><main id="main" class="page-content">
+<!--
+  Side projects (兴趣开发) — how to add things
+
+  1. A new project: copy one <article class="sp-card"> into the .sp-grid of its category.
+     Images go in assets/side-projects/<project-id>/ (games keep theirs in assets/games/<id>/).
+     Every visible text has data-en (English) and data-zh (Chinese); keep both in step.
+
+     Game or web project (opens in a new tab):
+       <article class="sp-card" style="--accent:#ff9a57">
+         <a class="sp-card-cover" href="LINK" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+           <img src="COVER" alt="" loading="lazy" decoding="async">
+           <img class="sp-card-logo" src="LOGO" alt="" loading="lazy" decoding="async">   (optional)
+           <span class="sp-card-status"><span data-en="Test build" data-zh="测试版">Test build</span></span>   (optional)
+         </a>
+         <div class="sp-card-body">
+           <p class="sp-card-kind"><span data-en="Kind" data-zh="类型">Kind</span></p>
+           <h3 data-en="Title" data-zh="标题">Title</h3>
+           <p class="sp-card-desc" data-en="Two or three casual sentences." data-zh="两三句随意的介绍。">Two or three casual sentences.</p>
+           <ul class="sp-card-meta"><li><span data-en="Fact" data-zh="要点">Fact</span></li></ul>
+           <a class="sp-card-action" href="LINK" target="_blank" rel="noopener"><span data-en="Play now" data-zh="开始试玩">Play now</span><span aria-hidden="true">↗</span></a>
+         </div>
+       </article>
+
+     Video project (plays in a pop-up player on this page; without JavaScript the link opens the file):
+       <article class="sp-card sp-card--video" style="--accent:#5aa2ff">
+         <a class="sp-card-cover" href="VIDEO.mp4" data-video="VIDEO.mp4" data-poster="POSTER.webp" tabindex="-1" aria-hidden="true">
+           <img src="POSTER.webp" alt="" loading="lazy" decoding="async">
+           <span class="sp-card-duration">2:30</span>   (optional)
+         </a>
+         <div class="sp-card-body">
+           ... kind, h3, desc, meta as above ...
+           <a class="sp-card-action" href="VIDEO.mp4" data-video="VIDEO.mp4" data-poster="POSTER.webp"><span data-en="Watch the video" data-zh="观看视频">Watch the video</span><span aria-hidden="true">▶</span></a>
+         </div>
+       </article>
+
+  2. A new category: copy a <section class="sp-category"> (give it a new id), and add a matching
+     <a class="sp-tab" href="#ID" data-filter="ID"> in .sp-tabs. Counts update by themselves, and a
+     category with no cards stays hidden, tab included.
+-->
 <section class="wrap sp-hero">
   <p class="qe-kicker">SIDE PROJECTS · JUST FOR FUN</p>
-  <h1 data-en="Small games, made for fun." data-zh="闲下来，写点小游戏。">Small games, made for fun.</h1>
-  <p class="sp-lead" data-en="Outside research and the company, I like writing small games in my spare time. They’re things I build while learning as I go, with no grand plan beyond being fun to play. All three run right in the browser, so just open one and try it." data-zh="科研和公司之外，有空的时候我喜欢自己写点小游戏。都是边学边做的小东西，没什么宏大目标，好玩就行。三个游戏都能直接在网页里玩，点开就行。">Outside research and the company, I like writing small games in my spare time. They’re things I build while learning as I go, with no grand plan beyond being fun to play. All three run right in the browser, so just open one and try it.</p>
-  <ul class="sp-index" aria-label="Games / 游戏"><li><a href="#miaomiao"><span class="sp-index-no">01</span><span data-en="Miaomiao Shounaguan" data-zh="喵喵收纳馆">Miaomiao Shounaguan</span></a></li><li><a href="#chain-survivor"><span class="sp-index-no">02</span><span data-en="Chain Survivor" data-zh="链子幸存者">Chain Survivor</span></a></li><li><a href="#canghai"><span class="sp-index-no">03</span><span data-en="Canghai Sangtian" data-zh="沧海桑田">Canghai Sangtian</span></a></li></ul>
+  <h1 data-en="Small things, made for fun." data-zh="闲下来，捣鼓点小东西。">Small things, made for fun.</h1>
+  <p class="sp-lead" data-en="Outside research and the company, I like making small things in my spare time: games for now, and whatever else comes up next. They’re things I build while learning as I go, sorted by type below, and each one opens right in the browser." data-zh="科研和公司之外，有空的时候我喜欢自己捣鼓点小东西：现在是小游戏，以后想到什么就做什么。都是边学边做的小玩意儿，按类型整理在下面，点开就能玩、能看。">Outside research and the company, I like making small things in my spare time: games for now, and whatever else comes up next. They’re things I build while learning as I go, sorted by type below, and each one opens right in the browser.</p>
 </section>
-<section class="gs-section sp-game sp-miaomiao" id="miaomiao" aria-labelledby="miaomiao-title"><div class="wrap">
-    <article class="gs-feature">
-      <div class="gs-copy">
-        <img class="sp-game-logo" src="assets/games/miaomiao/logo.webp" width="960" height="340" alt="" aria-hidden="true" loading="lazy" decoding="async">
-        <p class="eyebrow"><span data-en="01 · CASUAL PUZZLE · TILE MATCHING" data-zh="01 · 休闲益智 · 三消收纳">01 · CASUAL PUZZLE · TILE MATCHING</span></p>
-        <h3 id="miaomiao-title" data-en="Miaomiao Shounaguan" data-zh="喵喵收纳馆">Miaomiao Shounaguan</h3>
-        <p class="gs-tagline" data-en="Tidy Grandma’s old shop, and rescue a few cats along the way." data-zh="收拾奶奶的老店，顺手救几只猫。">Tidy Grandma’s old shop, and rescue a few cats along the way.</p>
-        <p class="gs-description" data-en="The first one I started. The rules are simple: tap items into the tray, three of a kind clear, and if all seven slots fill up you lose. The story sends you back to Grandma’s junk shop, shut for almost a year, where you and Daju, a ginger cat who refuses to leave, take on the Rat Gang, rescue kittens and slowly turn the place into a cat café. I meant to make a few levels to try it out and ended up with 150." data-zh="最早动手做的一个。玩法很简单：点物品放进收纳格，凑齐三个一样的就消掉，7 个格子塞满就输。故事是回到奶奶关了快一年的老杂物铺，和赖着不走的橘猫大橘一起斗鼠帮、救小猫，把店一点点收拾成猫咖。本来只想做几关试试，结果越写越多，写到了 150 关。">The first one I started. The rules are simple: tap items into the tray, three of a kind clear, and if all seven slots fill up you lose. The story sends you back to Grandma’s junk shop, shut for almost a year, where you and Daju, a ginger cat who refuses to leave, take on the Rat Gang, rescue kittens and slowly turn the place into a cat café. I meant to make a few levels to try it out and ended up with 150.</p>
-        <dl class="gs-stats"><div><dt>150</dt><dd data-en="story levels" data-zh="关主线剧情">story levels</dd></div><div><dt>9</dt><dd data-en="boss levels" data-zh="场鼠帮 Boss 关">boss levels</dd></div><div><dt>5</dt><dd data-en="shop cats" data-zh="只店猫">shop cats</dd></div><div><dt>55</dt><dd data-en="cat outfits" data-zh="件猫咪装扮">cat outfits</dd></div></dl>
-        <div class="gs-actions"><a class="gs-play-btn" href="games/miaomiao/" target="_blank" rel="noopener"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg><span data-en="Play now" data-zh="开始试玩">Play now</span></a><p class="gs-hint" data-en="In Chinese · best in portrait on a phone" data-zh="中文 · 手机竖屏体验最佳">In Chinese · best in portrait on a phone</p></div>
-      </div>
-      <a class="gs-preview" href="games/miaomiao/" target="_blank" rel="noopener" aria-label="Play Miaomiao Shounaguan / 试玩喵喵收纳馆">
-        <span class="gs-phone gs-phone-back"><img src="assets/games/miaomiao/shot-10.webp" width="780" height="1688" alt="The front-room café, all fixed up / 收拾好的前厅猫咖" loading="lazy" decoding="async"></span>
-        <span class="gs-phone gs-phone-front"><img src="assets/games/miaomiao/shot-04.webp" width="780" height="1688" alt="Level 10, Rat Gang turf: a rat sits in a tray slot / 第 10 关「鼠帮的地盘」" loading="lazy" decoding="async"></span>
-        <span class="gs-play"><span class="gs-play-icon"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg></span><span data-en="Tap to play" data-zh="点击试玩">Tap to play</span></span>
-      </a>
-    </article>
-  </div></section><section class="gs-section sp-game sp-chain-survivor is-flip" id="chain-survivor" aria-labelledby="chain-survivor-title"><div class="wrap">
-    <article class="gs-feature">
-      <div class="gs-copy">
-        <img class="sp-game-logo" src="assets/games/chain-survivor/logo.svg" width="960" height="340" alt="" aria-hidden="true" loading="lazy" decoding="async">
-        <p class="eyebrow"><span data-en="02 · ACTION · HORDE SURVIVAL · TEST BUILD" data-zh="02 · 动作 · 割草生存 · 测试版">02 · ACTION · HORDE SURVIVAL · TEST BUILD</span></p>
-        <h3 id="chain-survivor-title" data-en="Chain Survivor" data-zh="链子幸存者">Chain Survivor</h3>
-        <p class="gs-tagline" data-en="Two players, one chain, a whole horde." data-zh="两个人，一根链子，一大群怪。">Two players, one chain, a whole horde.</p>
-        <p class="gs-description" data-en="I wanted something two friends could play squeezed in front of one computer. It’s a pixel-art horde survival game: the Knight and the Gunner are chained together, and the further apart they move, the tighter the chain pulls, so charging ahead or going back for your partner is a call for two. You can play solo too. It’s still a browser test build that I keep changing, and the pictures here are concept art." data-zh="想做一个能和朋友挤在一台电脑前玩的游戏。像素风割草生存：骑士和枪手被一根链子拴在一起，离得越远链子绷得越紧，往前冲还是回头拉队友，得两个人商量着来。一个人也能玩。现在还是浏览器测试版，边玩边改，这里的图是概念美术。">I wanted something two friends could play squeezed in front of one computer. It’s a pixel-art horde survival game: the Knight and the Gunner are chained together, and the further apart they move, the tighter the chain pulls, so charging ahead or going back for your partner is a call for two. You can play solo too. It’s still a browser test build that I keep changing, and the pictures here are concept art.</p>
-        <dl class="gs-stats"><div><dt>2</dt><dd data-en="heroes" data-zh="位角色">heroes</dd></div><div><dt>1–2</dt><dd data-en="players on one screen" data-zh="人同屏">players on one screen</dd></div><div><dt>3</dt><dd data-en="starting weapons" data-zh="种初始武器">starting weapons</dd></div><div><dt>3</dt><dd data-en="boss fights" data-zh="场首领战">boss fights</dd></div></dl>
-        <div class="gs-actions"><a class="gs-play-btn" href="games/chain-survivor/" target="_blank" rel="noopener"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg><span data-en="Play now" data-zh="开始试玩">Play now</span></a><p class="gs-hint" data-en="In Chinese · keyboard on a computer, touch joystick on a phone" data-zh="中文 · 电脑用键盘，手机用触屏摇杆">In Chinese · keyboard on a computer, touch joystick on a phone</p></div>
-      </div>
-      <a class="gs-preview" href="games/chain-survivor/" target="_blank" rel="noopener" aria-label="Play Chain Survivor / 试玩链子幸存者">
-        <span class="gs-phone gs-phone-back"><img src="assets/games/chain-survivor/shot-08.webp" width="780" height="1688" alt="Concept art: elites, the Butcher and the Iron General / 概念美术：精英怪巨墩屠夫、铁壁将军" loading="lazy" decoding="async"></span>
-        <span class="gs-phone gs-phone-front"><img src="assets/games/chain-survivor/shot-01.webp" width="780" height="1688" alt="Concept art: two players chained together in the middle of the horde / 概念美术：两人被链子连在一起，困在怪潮正中" loading="lazy" decoding="async"></span>
-        <span class="gs-play"><span class="gs-play-icon"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg></span><span data-en="Tap to play" data-zh="点击试玩">Tap to play</span></span>
-      </a>
-    </article>
-  </div></section><section class="gs-section sp-game sp-canghai" id="canghai" aria-labelledby="canghai-title"><div class="wrap">
-    <article class="gs-feature">
-      <div class="gs-copy">
-        <img class="sp-game-logo" src="assets/games/canghai/logo.webp" width="960" height="442" alt="" aria-hidden="true" loading="lazy" decoding="async">
-        <p class="eyebrow"><span data-en="03 · SIMULATION · FARMING" data-zh="03 · 模拟经营 · 种田">03 · SIMULATION · FARMING</span></p>
-        <h3 id="canghai-title" data-en="Canghai Sangtian" data-zh="沧海桑田">Canghai Sangtian</h3>
-        <p class="gs-tagline" data-en="Fields today, sea in a hundred years." data-zh="今日桑田，百年沧海。">Fields today, sea in a hundred years.</p>
-        <p class="gs-description" data-en="The newest one, a farming game. While turning the soil you find an old pocket watch, and winding it takes you between a valley farm in 2026 and a sea refuge in 2126. Clear land and sell grain for cash today, sell grain at the dock a century later for star credits and drones, and slowly hand all 36 fields over to the drones. When things are quiet, take a submarine out fishing. Completely free, with no ads." data-zh="最新的一个，种田游戏。翻地时捡到一只旧怀表，拧一下表冠，就能在 2026 年的山谷农场和 2126 年的海上避难所之间来回跑：今天开荒种地、卖粮换钱，百年后在码头卖粮换星元、买无人机，慢慢把 36 块田都交给无人机打理。闲了还能坐潜艇出海钓鱼。完全免费，没有广告。">The newest one, a farming game. While turning the soil you find an old pocket watch, and winding it takes you between a valley farm in 2026 and a sea refuge in 2126. Clear land and sell grain for cash today, sell grain at the dock a century later for star credits and drones, and slowly hand all 36 fields over to the drones. When things are quiet, take a submarine out fishing. Completely free, with no ads.</p>
-        <dl class="gs-stats"><div><dt>36</dt><dd data-en="fields to open" data-zh="块田">fields to open</dd></div><div><dt>6</dt><dd data-en="kinds of drones" data-zh="种无人机">kinds of drones</dd></div><div><dt>2</dt><dd data-en="eras" data-zh="个时代">eras</dd></div><div><dt>0</dt><dd data-en="ads or in-app purchases" data-zh="广告和内购">ads or in-app purchases</dd></div></dl>
-        <div class="gs-actions"><a class="gs-play-btn" href="games/canghai/" target="_blank" rel="noopener"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg><span data-en="Play now" data-zh="开始试玩">Play now</span></a><p class="gs-hint" data-en="In Chinese · best in a desktop browser" data-zh="中文 · 推荐用电脑浏览器">In Chinese · best in a desktop browser</p></div>
-      </div>
-      <a class="gs-preview" href="games/canghai/" target="_blank" rel="noopener" aria-label="Play Canghai Sangtian / 试玩沧海桑田">
-        <span class="gs-phone gs-phone-back"><img src="assets/games/canghai/shot-03.webp" width="780" height="1387" alt="The sea a century on: the valley has become the sea of 2126 / 百年后的海：山谷成了 2126 年的大海" loading="lazy" decoding="async"></span>
-        <span class="gs-phone gs-phone-front"><img src="assets/games/canghai/shot-01.webp" width="780" height="1387" alt="Yunxiu Farm: the farmhouse, the seed shop and the village granary / 云岫农场：农舍、种子铺和山村粮站" loading="lazy" decoding="async"></span>
-        <span class="gs-play"><span class="gs-play-icon"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0l12 7-12 7z"/></svg></span><span data-en="Tap to play" data-zh="点击试玩">Tap to play</span></span>
-      </a>
-    </article>
-  </div></section>
+<nav class="sp-tabs-bar" aria-label="Project categories / 项目分类"><div class="wrap sp-tabs"><a class="sp-tab is-active" href="#all" data-filter="all" aria-current="true"><span data-en="All" data-zh="全部">All</span><span class="sp-tab-count" data-count-all></span></a><a class="sp-tab" href="#games" data-filter="games"><span data-en="Games" data-zh="小游戏">Games</span><span class="sp-tab-count" data-count-for="games"></span></a><a class="sp-tab" href="#data-video" data-filter="data-video"><span data-en="Data &amp; video" data-zh="数据分析与视频">Data &amp; video</span><span class="sp-tab-count" data-count-for="data-video"></span></a></div></nav>
+
+<section class="sp-category wrap" id="games" data-category="games" aria-labelledby="games-title">
+  <header class="sp-category-head">
+    <span class="sp-category-no">01</span>
+    <div><h2 id="games-title" data-en="Games" data-zh="小游戏">Games</h2><p data-en="Small games that play right in the browser." data-zh="网页上点开就能玩的小游戏。">Small games that play right in the browser.</p></div>
+    <span class="sp-category-count" data-count></span>
+  </header>
+  <div class="sp-grid">
+      <article class="sp-card" style="--accent:#ff9a57">
+        <a class="sp-card-cover" href="games/miaomiao/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="assets/games/miaomiao/shot-10.webp" width="780" height="1688" alt="" loading="lazy" decoding="async" style="object-position:center 55%">
+          <img class="sp-card-logo" src="assets/games/miaomiao/logo.webp" width="960" height="340" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="sp-card-body">
+          <p class="sp-card-kind"><span data-en="Casual puzzle · tile matching" data-zh="休闲益智 · 三消收纳">Casual puzzle · tile matching</span></p>
+          <h3 data-en="Miaomiao Shounaguan" data-zh="喵喵收纳馆">Miaomiao Shounaguan</h3>
+          <p class="sp-card-desc" data-en="The first one I started: tap items into the tray and clear three of a kind, while tidying Grandma’s old shop into a cat café and rescuing kittens along the way. I meant to make a few levels and ended up with 150." data-zh="最早动手做的一个：点物品放进收纳格，凑齐三个就消掉，一边把奶奶的老杂物铺收拾成猫咖，一边救下藏在杂物里的小猫。本来只想做几关试试，结果写到了 150 关。">The first one I started: tap items into the tray and clear three of a kind, while tidying Grandma’s old shop into a cat café and rescuing kittens along the way. I meant to make a few levels and ended up with 150.</p>
+          <ul class="sp-card-meta"><li><span data-en="150 levels" data-zh="150 关">150 levels</span></li><li><span data-en="Best on a phone" data-zh="手机竖屏">Best on a phone</span></li><li><span data-en="In Chinese" data-zh="中文">In Chinese</span></li></ul>
+          <a class="sp-card-action" href="games/miaomiao/" target="_blank" rel="noopener"><span data-en="Play now" data-zh="开始试玩">Play now</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="sp-card" style="--accent:#ff6f7d">
+        <a class="sp-card-cover" href="games/chain-survivor/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="assets/games/chain-survivor/shot-01.webp" width="780" height="1688" alt="" loading="lazy" decoding="async" style="object-position:center 45%">
+          <img class="sp-card-logo" src="assets/games/chain-survivor/logo.svg" width="960" height="340" alt="" loading="lazy" decoding="async"><span class="sp-card-status"><span data-en="Test build" data-zh="测试版">Test build</span></span>
+        </a>
+        <div class="sp-card-body">
+          <p class="sp-card-kind"><span data-en="Action · horde survival" data-zh="动作 · 割草生存">Action · horde survival</span></p>
+          <h3 data-en="Chain Survivor" data-zh="链子幸存者">Chain Survivor</h3>
+          <p class="sp-card-desc" data-en="Something two friends can play squeezed in front of one computer: the Knight and the Gunner are chained together, so charging ahead or going back for your partner is a call for two. Solo works too." data-zh="想做一个能和朋友挤在一台电脑前玩的游戏：骑士和枪手被一根链子拴在一起，往前冲还是回头拉队友，得两个人商量着来。一个人也能玩。">Something two friends can play squeezed in front of one computer: the Knight and the Gunner are chained together, so charging ahead or going back for your partner is a call for two. Solo works too.</p>
+          <ul class="sp-card-meta"><li><span data-en="1–2 players" data-zh="单人 / 双人">1–2 players</span></li><li><span data-en="Keyboard or touch" data-zh="键盘或触屏">Keyboard or touch</span></li><li><span data-en="Concept art shown" data-zh="图为概念美术">Concept art shown</span></li></ul>
+          <a class="sp-card-action" href="games/chain-survivor/" target="_blank" rel="noopener"><span data-en="Play now" data-zh="开始试玩">Play now</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="sp-card" style="--accent:#52c2d6">
+        <a class="sp-card-cover" href="games/canghai/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="assets/games/canghai/shot-01.webp" width="780" height="1387" alt="" loading="lazy" decoding="async" style="object-position:center 40%">
+          <img class="sp-card-logo" src="assets/games/canghai/logo.webp" width="960" height="442" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="sp-card-body">
+          <p class="sp-card-kind"><span data-en="Simulation · farming" data-zh="模拟经营 · 种田">Simulation · farming</span></p>
+          <h3 data-en="Canghai Sangtian" data-zh="沧海桑田">Canghai Sangtian</h3>
+          <p class="sp-card-desc" data-en="The newest one: an old pocket watch takes you between a valley farm in 2026 and a sea refuge in 2126. Farm today, sell grain a century later for drones, and slowly hand all 36 fields over to them." data-zh="最新的一个：一只旧怀表，让你在 2026 年的山谷农场和 2126 年的海上避难所之间来回跑。今天种地卖粮，百年后换无人机，慢慢把 36 块田都交给它们打理。">The newest one: an old pocket watch takes you between a valley farm in 2026 and a sea refuge in 2126. Farm today, sell grain a century later for drones, and slowly hand all 36 fields over to them.</p>
+          <ul class="sp-card-meta"><li><span data-en="36 fields" data-zh="36 块田">36 fields</span></li><li><span data-en="Desktop browser" data-zh="电脑浏览器">Desktop browser</span></li><li><span data-en="Free, no ads" data-zh="免费无广告">Free, no ads</span></li></ul>
+          <a class="sp-card-action" href="games/canghai/" target="_blank" rel="noopener"><span data-en="Play now" data-zh="开始试玩">Play now</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+  </div>
+</section>
+<section class="sp-category wrap" id="data-video" data-category="data-video" aria-labelledby="data-video-title">
+  <header class="sp-category-head">
+    <span class="sp-category-no">02</span>
+    <div><h2 id="data-video-title" data-en="Data &amp; video" data-zh="数据分析与视频">Data &amp; video</h2><p data-en="Digging into data, then telling the story in a short video." data-zh="拿数据做点分析，再剪成短片讲出来。">Digging into data, then telling the story in a short video.</p></div>
+    <span class="sp-category-count" data-count></span>
+  </header>
+  <div class="sp-grid">
+      <!-- Add data-analysis / video projects here, using the video card in the template at the top of this file. -->
+    
+  </div>
+</section>
 <section class="wrap sp-foot">
-  <p class="sp-note" data-en="All three games are in Simplified Chinese. Progress is saved in your own browser and starts over on another device or after clearing browser data." data-zh="三个游戏都是简体中文；进度只保存在你自己的浏览器里，换设备或清除浏览器数据后会从头开始。">All three games are in Simplified Chinese. Progress is saved in your own browser and starts over on another device or after clearing browser data.</p>
-  <a class="sp-company" href="https://knewlabs.ai/games/" target="_blank" rel="noopener noreferrer"><img src="assets/company/qcera-logo-light.webp" width="560" height="234" alt="Qichuang Era 奇创纪元" loading="lazy" decoding="async"><span data-en="These games are also on the Qichuang Era website" data-zh="这几个游戏在奇创纪元官网上也能玩">These games are also on the Qichuang Era website</span><span aria-hidden="true">↗</span></a>
+  <p class="sp-note" data-en="The games are in Simplified Chinese. Progress is saved in your own browser and starts over on another device or after clearing browser data." data-zh="游戏都是简体中文；进度只保存在你自己的浏览器里，换设备或清除浏览器数据后会从头开始。">The games are in Simplified Chinese. Progress is saved in your own browser and starts over on another device or after clearing browser data.</p>
+  <a class="sp-company" href="https://knewlabs.ai/games/" target="_blank" rel="noopener noreferrer"><img src="assets/company/qcera-logo-light.webp" width="560" height="234" alt="Qichuang Era 奇创纪元" loading="lazy" decoding="async"><span data-en="The games are also on the Qichuang Era website" data-zh="这几个游戏在奇创纪元官网上也能玩">The games are also on the Qichuang Era website</span><span aria-hidden="true">↗</span></a>
 </section>
+<dialog class="sp-player" aria-label="Video player / 视频播放">
+  <button type="button" class="sp-player-close" aria-label="Close / 关闭">×</button>
+  <video controls playsinline preload="none"></video>
+</dialog>
 <section class="edition-next wrap"><span class="eyebrow">NEXT CHAPTER</span><a href="life.html"><span data-en="Life, photographs and writing" data-zh="生活、照片与写作">Life, photographs and writing</span><span aria-hidden="true">↗</span></a></section>
 </main><footer class="wrap footer multi-footer"><a class="brand" href="index.html"><img class="brand-mark" src="assets/monogram.svg?v=li-20261015" width="43" height="43" alt="" aria-hidden="true" decoding="async">Chuangqi Li</a><div class="footer-links"><a href="contact.html"><span data-en="Get in touch" data-zh="联系我">Get in touch</span></a><a href="cv.html"><span data-en="Curriculum vitae" data-zh="个人简历">Curriculum vitae</span></a><a href="#top"><span data-en="Back to top" data-zh="返回顶部">Back to top</span> ↑</a></div><span><span data-en="Research, life &amp; everything in between." data-zh="研究、生活，以及其间的一切。">Research, life &amp; everything in between.</span></span><div class="footer-contacts"><a href="mailto:lichuangqi@qceratech.cn"><span class="" data-en="Company" data-zh="公司联系">Company</span> · lichuangqi@qceratech.cn</a><a href="mailto:cq.l@outlook.com"><span class="" data-en="Research" data-zh="科研联系">Research</span> · cq.l@outlook.com</a></div><div class="edition-footnote"><span>© Chuangqi Li · Research &amp; practice</span><button type="button" class="edition-motion" aria-pressed="false"><span data-en="Reduce motion" data-zh="减少动态效果">Reduce motion</span></button></div></footer></body></html>
